@@ -1,14 +1,34 @@
 #!/usr/bin/env python3
-"""Send pump leads to Telegram. Sends nothing when there are no leads.
+"""Send quality pump leads to Telegram. Silent when there are none.
 
-The bot token and chat id come from the environment (GitHub secrets in
-Actions) — never put them in this file:
-  TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+Each beep carries the numbers a DM opener needs: traction, socials,
+and why it passed. Token/chat id from the environment only.
 """
 import json
 import os
 
 import requests
+
+
+def format_lead(lead):
+    lines = [f"{lead['name']} (${lead['symbol']}) "
+             f"score {lead.get('quality_score', '?')}"]
+    buys, buyers = lead.get("buys"), lead.get("unique_buyers")
+    mcap = lead.get("market_cap_sol")
+    if buys is not None:
+        lines.append(f"  traction: {buys} buys, {buyers} unique buyers, "
+                     f"mcap {mcap:.0f} SOL" if mcap else
+                     f"  traction: {buys} buys, {buyers} unique buyers")
+    if lead.get("description"):
+        lines.append(f"  building: {lead['description'][:160]}")
+    for label, key in (("X", "twitter"), ("Telegram", "telegram"),
+                       ("Site", "website")):
+        if lead.get(key):
+            lines.append(f"  {label}: {lead[key]}")
+    if lead.get("discord_status") == "not_found" and lead.get("website"):
+        lines.append("  Discord: none on site (build fit)")
+    lines.append(f"  {lead['pump_link']}")
+    return "\n".join(lines)
 
 
 def main():
@@ -20,19 +40,15 @@ def main():
         return
     leads = data.get("leads", [])
     if not leads:
-        print("No leads, staying silent.")
+        print("No quality leads, staying silent.")
         return
     token = os.environ["TELEGRAM_BOT_TOKEN"]
     chat_id = os.environ["TELEGRAM_CHAT_ID"]
-    lines = [f"New pump leads ({len(leads)}):"]
-    for lead in leads:
-        reason = lead["reasons"][0] if lead.get("reasons") else ""
-        lines.append(f"- {lead['name']} (${lead['symbol']}): {reason}")
-        lines.append(f"  {lead['pump_link']}")
-    text = "\n".join(lines)
+    text = (f"Quality pump projects ({len(leads)}):\n\n"
+            + "\n\n".join(format_lead(lead) for lead in leads))
     resp = requests.post(
         f"https://api.telegram.org/bot{token}/sendMessage",
-        json={"chat_id": chat_id, "text": text},
+        json={"chat_id": chat_id, "text": text[:4096]},
         timeout=30,
     )
     resp.raise_for_status()
