@@ -4,7 +4,7 @@ on:
   schedule:
     # Hourly. Public repo = unlimited Actions minutes.
     # One sweep: 5 min listening + 3 min traction watch.
-    - cron: "0 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch: # run it by hand any time from the Actions tab
 
 permissions:
