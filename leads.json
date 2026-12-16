@@ -1,12 +1,41 @@
 {
-  "run_at": "2026-12-16T08:04:08.051620+00:00",
-  "caught": 43,
-  "candidates": 1,
+  "run_at": "2026-12-16T18:56:47.658602+00:00",
+  "caught": 58,
+  "candidates": 2,
   "skipped": {
-    "surface": 42,
+    "surface": 56,
     "serial_creator": 0,
     "seen_project": 0,
     "duplicate": 0
   },
-  "leads": []
+  "leads": [
+    {
+      "name": "memequilt.fun",
+      "symbol": "MEMEQUILT ",
+      "mint": "8THdupDN9oMLC35j6ufhu8LwipczoC2ixQDvC7Ynpump",
+      "pump_link": "https://pump.fun/coin/8THdupDN9oMLC35j6ufhu8LwipczoC2ixQDvC7Ynpump",
+      "creator": "5fw64WGf4xiskVYUw1hm762NLRa8eTtZGAbJhwYexYKU",
+      "created_at": "2026-12-16T19:01:54.393645+00:00",
+      "twitter": null,
+      "telegram": "https://t.me/memequilt",
+      "website": "https://memequilt.fun",
+      "website_loads": true,
+      "discord_status": "not_found",
+      "description": "Memequilt is an endless zoom through illustrated memecoin worlds. $MEMEQUILT trades against SOL. Once rewards go live, 80% of collected creator fees goes to the owner and 20% funds the holder pool. Hold 250,000+ $MEMEQUILT to qualify. SOL payouts depend on pool funds, balance, an",
+      "has_description": true,
+      "initial_buy_sol": 8.395061727,
+      "market_cap_sol": 45.796233768876576,
+      "buys": 0,
+      "sells": 0,
+      "unique_buyers": 0,
+      "quality_score": 5,
+      "reasons": [
+        "Telegram community chat",
+        "website loads",
+        "real description of what they are building",
+        "no Discord on site: Discord build fit",
+        "market cap 46 SOL"
+      ]
+    }
+  ]
 }
