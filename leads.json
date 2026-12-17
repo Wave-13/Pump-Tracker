@@ -1,41 +1,12 @@
 {
-  "run_at": "2026-12-17T00:56:41.735831+00:00",
-  "caught": 82,
-  "candidates": 4,
+  "run_at": "2026-12-17T07:18:31.310149+00:00",
+  "caught": 39,
+  "candidates": 0,
   "skipped": {
-    "surface": 76,
+    "surface": 39,
     "serial_creator": 0,
     "seen_project": 0,
-    "duplicate": 2
+    "duplicate": 0
   },
-  "leads": [
-    {
-      "name": "Moon Rocket",
-      "symbol": "MROCK",
-      "mint": "Bingr3qBqwGPo8MkjLC7yd6GcT18KzoAeR3zP8TCwqFj",
-      "pump_link": "https://pump.fun/coin/Bingr3qBqwGPo8MkjLC7yd6GcT18KzoAeR3zP8TCwqFj",
-      "creator": "DmC8LFnBie8aJ1SnZTfpGTJSZroTEAN2iTtjtzBgztX",
-      "created_at": "2026-12-17T01:01:42.240522+00:00",
-      "twitter": "https://x.com/moonrocket",
-      "telegram": "https://t.me/moonrocket",
-      "website": "https://moonrocket.xyz",
-      "website_loads": false,
-      "discord_status": "not_found",
-      "description": "Moon Rocket: to the moon and beyond. Community driven meme token.",
-      "has_description": true,
-      "initial_buy_sol": 1.777777776,
-      "market_cap_sol": 31.370834432458498,
-      "buys": 0,
-      "sells": 0,
-      "unique_buyers": 0,
-      "quality_score": 5,
-      "reasons": [
-        "Telegram community chat",
-        "dedicated X profile",
-        "real description of what they are building",
-        "no Discord on site: Discord build fit",
-        "market cap 31 SOL"
-      ]
-    }
-  ]
+  "leads": []
 }
