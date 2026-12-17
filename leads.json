@@ -1,40 +1,40 @@
 {
-  "run_at": "2026-12-16T18:56:47.658602+00:00",
-  "caught": 58,
-  "candidates": 2,
+  "run_at": "2026-12-17T00:56:41.735831+00:00",
+  "caught": 82,
+  "candidates": 4,
   "skipped": {
-    "surface": 56,
+    "surface": 76,
     "serial_creator": 0,
     "seen_project": 0,
-    "duplicate": 0
+    "duplicate": 2
   },
   "leads": [
     {
-      "name": "memequilt.fun",
-      "symbol": "MEMEQUILT ",
-      "mint": "8THdupDN9oMLC35j6ufhu8LwipczoC2ixQDvC7Ynpump",
-      "pump_link": "https://pump.fun/coin/8THdupDN9oMLC35j6ufhu8LwipczoC2ixQDvC7Ynpump",
-      "creator": "5fw64WGf4xiskVYUw1hm762NLRa8eTtZGAbJhwYexYKU",
-      "created_at": "2026-12-16T19:01:54.393645+00:00",
-      "twitter": null,
-      "telegram": "https://t.me/memequilt",
-      "website": "https://memequilt.fun",
-      "website_loads": true,
+      "name": "Moon Rocket",
+      "symbol": "MROCK",
+      "mint": "Bingr3qBqwGPo8MkjLC7yd6GcT18KzoAeR3zP8TCwqFj",
+      "pump_link": "https://pump.fun/coin/Bingr3qBqwGPo8MkjLC7yd6GcT18KzoAeR3zP8TCwqFj",
+      "creator": "DmC8LFnBie8aJ1SnZTfpGTJSZroTEAN2iTtjtzBgztX",
+      "created_at": "2026-12-17T01:01:42.240522+00:00",
+      "twitter": "https://x.com/moonrocket",
+      "telegram": "https://t.me/moonrocket",
+      "website": "https://moonrocket.xyz",
+      "website_loads": false,
       "discord_status": "not_found",
-      "description": "Memequilt is an endless zoom through illustrated memecoin worlds. $MEMEQUILT trades against SOL. Once rewards go live, 80% of collected creator fees goes to the owner and 20% funds the holder pool. Hold 250,000+ $MEMEQUILT to qualify. SOL payouts depend on pool funds, balance, an",
+      "description": "Moon Rocket: to the moon and beyond. Community driven meme token.",
       "has_description": true,
-      "initial_buy_sol": 8.395061727,
-      "market_cap_sol": 45.796233768876576,
+      "initial_buy_sol": 1.777777776,
+      "market_cap_sol": 31.370834432458498,
       "buys": 0,
       "sells": 0,
       "unique_buyers": 0,
       "quality_score": 5,
       "reasons": [
         "Telegram community chat",
-        "website loads",
+        "dedicated X profile",
         "real description of what they are building",
         "no Discord on site: Discord build fit",
-        "market cap 46 SOL"
+        "market cap 31 SOL"
       ]
     }
   ]
