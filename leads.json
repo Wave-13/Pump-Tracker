@@ -1,12 +1,42 @@
 {
-  "run_at": "2026-12-22T16:45:48.629444+00:00",
-  "caught": 59,
-  "candidates": 2,
+  "run_at": "2026-12-22T21:57:47.806518+00:00",
+  "caught": 63,
+  "candidates": 1,
   "skipped": {
-    "surface": 57,
-    "serial_creator": 0,
+    "surface": 56,
+    "serial_creator": 6,
     "seen_project": 0,
     "duplicate": 0
   },
-  "leads": []
+  "leads": [
+    {
+      "name": "ANGRY MOUSE",
+      "symbol": "MOOD",
+      "mint": "31ZiQ463CDVWGA25jkSFdSYBUznH9L1RUCFG8e2ipump",
+      "pump_link": "https://pump.fun/coin/31ZiQ463CDVWGA25jkSFdSYBUznH9L1RUCFG8e2ipump",
+      "creator": "3dAmRkF5jp6ZvKf9ZWR55k6GXqXchdD9gCmw9ArVsyMo",
+      "created_at": "2026-12-22T22:02:51.846289+00:00",
+      "twitter": "https://x.com/Jbell101880",
+      "telegram": "https://t.me/angrymouse_mood",
+      "website": "https://claude.ai/artifact/R5WEkMJ2rzg1AmMZ9y",
+      "website_loads": true,
+      "discord_status": "not_found",
+      "description": "\ud83d\udc2d $MOOD \u2014 No Permission. No Apologies. Just Pure Attitude.\n\nThe little mouse that has absolutely no respect for the noise. Small in size, BIG in attitude. $MOOD is bringing a rebellious meme culture to Solana, powered by community, creativity, and unapologetic energy.\n\nNo drama. ",
+      "has_description": true,
+      "initial_buy_sol": 1.48148148,
+      "market_cap_sol": 30.788557818439926,
+      "buys": 0,
+      "sells": 0,
+      "unique_buyers": 0,
+      "quality_score": 6,
+      "reasons": [
+        "Telegram community chat",
+        "dedicated X profile",
+        "website loads",
+        "real description of what they are building",
+        "no Discord on site: Discord build fit",
+        "market cap 31 SOL"
+      ]
+    }
+  ]
 }
