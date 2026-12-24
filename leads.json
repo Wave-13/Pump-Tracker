@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-24T10:22:35.285141+00:00",
-  "caught": 94,
+  "run_at": "2026-12-24T17:44:09.692159+00:00",
+  "caught": 126,
   "candidates": 0,
   "skipped": {
-    "surface": 94,
-    "serial_creator": 0,
+    "surface": 120,
+    "serial_creator": 6,
     "seen_project": 0,
     "duplicate": 0
   },
