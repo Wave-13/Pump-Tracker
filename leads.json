@@ -1,12 +1,41 @@
 {
-  "run_at": "2026-12-29T23:38:07.423100+00:00",
-  "caught": 96,
+  "run_at": "2026-12-30T06:24:58.669209+00:00",
+  "caught": 61,
   "candidates": 1,
   "skipped": {
-    "surface": 95,
+    "surface": 60,
     "serial_creator": 0,
     "seen_project": 0,
     "duplicate": 0
   },
-  "leads": []
+  "leads": [
+    {
+      "name": "Trace ai",
+      "symbol": "TRACEAI",
+      "mint": "3T3CtBdtJYJjBfxGBpYWd7AkkqG2h9iuH7CWBBL8pump",
+      "pump_link": "https://pump.fun/coin/3T3CtBdtJYJjBfxGBpYWd7AkkqG2h9iuH7CWBBL8pump",
+      "creator": "DGLr9KkFNVUnWx5mMPPEs52Aac3e8wMx5U6v6SeTGEpW",
+      "created_at": "2026-12-30T06:30:12.306110+00:00",
+      "twitter": null,
+      "telegram": "https://t.me/aitraceaisolan",
+      "website": "https://t.me/aitraceaisolan",
+      "website_loads": true,
+      "discord_status": "not_found",
+      "description": "TRACE AI is a real-time on-chain behavioral profiler for Solana.\nPaste any wallet address into our live terminal to audit true hold times, realized PnL, win rates, and copy-trade bait patterns before entering a position. Built to filter signal from noise in the trenches.\n\u2022 Live W",
+      "has_description": true,
+      "initial_buy_sol": 1.48148148,
+      "market_cap_sol": 30.788557818439926,
+      "buys": 0,
+      "sells": 0,
+      "unique_buyers": 0,
+      "quality_score": 5,
+      "reasons": [
+        "Telegram community chat",
+        "website loads",
+        "real description of what they are building",
+        "no Discord on site: Discord build fit",
+        "market cap 31 SOL"
+      ]
+    }
+  ]
 }
